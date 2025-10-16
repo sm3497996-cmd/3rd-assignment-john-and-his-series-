@@ -1,0 +1,7 @@
+a = float(input("Enter the first term (a): "))
+d = float(input("Enter the common difference (d): "))
+n = int(input("Enter the no. of terms (n): "))
+nth_term = a + (n-1) * d
+sum_n = (n / 2) * (2 * a + (n - 1) * d)
+print(f"\nThe {n}th term of the series is: {nth_term}")
+print(f"The sum of the series up to {n} terms is: {sum_n}")
